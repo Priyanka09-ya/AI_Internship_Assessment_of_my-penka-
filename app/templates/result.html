@@ -1,0 +1,134 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Analysis Result | SupportDesk AI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+<nav class="navbar navbar-dark">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="/">SupportDesk AI</a>
+    <a class="btn btn-sm btn-outline-light" href="/">New ticket</a>
+  </div>
+</nav>
+
+<main class="container py-5">
+
+  <div class="d-flex justify-content-between align-items-start flex-wrap gap-3 mb-4">
+    <div>
+      <span class="eyebrow">ANALYSIS COMPLETE</span>
+      <h1 class="display-6 fw-bold mt-2">Ticket assessment</h1>
+      <p class="text-secondary mb-0">{{ ticket.ticket_id }} · {{ ticket.priority }}</p>
+    </div>
+    <a class="btn btn-outline-primary" href="/">Analyze another</a>
+  </div>
+
+  <div class="row g-3 mb-4">
+    <div class="col-md-3">
+      <div class="metric">
+        <small>Predicted module</small>
+        <strong>{{ result.predicted_module|replace('_',' ')|title }}</strong>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="metric">
+        <small>Clarity</small>
+        <strong>{{ "Clear" if result.is_clear else "Needs details" }}</strong>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="metric">
+        <small>AI solvability</small>
+        <strong>{{ "Likely" if result.solvable_by_ai else "Not confirmed" }}</strong>
+      </div>
+    </div>
+
+    <div class="col-md-3">
+      <div class="metric">
+        <small>Confidence</small>
+        <strong>{{ (result.confidence * 100)|round|int }}%</strong>
+      </div>
+    </div>
+  </div>
+
+  <!-- Escalation Status -->
+  {% if result.escalation_required %}
+  <div class="alert alert-warning p-4 mb-4">
+    <h4 class="fw-bold">Human Support Required</h4>
+    <p class="mb-2">
+      AI could not confidently resolve this ticket independently.
+      It requires review by the support team.
+    </p>
+    <hr>
+    <p class="mb-1">
+      <strong>Status:</strong> {{ result.status }}
+    </p>
+    <p class="mb-0">
+      <strong>Assigned Team:</strong> {{ result.assigned_team }}
+    </p>
+  </div>
+  {% else %}
+  <div class="alert alert-success p-4 mb-4">
+    <h4 class="fw-bold">Resolved by AI</h4>
+    <p class="mb-1">No human escalation is currently required.</p>
+    <strong>Status:</strong> {{ result.status }}
+  </div>
+  {% endif %}
+
+  {% if result.requires_technical_team %}
+  <div class="alert alert-info">
+    Technical investigation is required. Developer-only repair instructions are withheld.
+  </div>
+  {% endif %}
+
+  <section class="panel p-4 mb-4">
+    <h2 class="h5 fw-bold">Suggested response</h2>
+    <p class="mb-0 response">{{ result.suggested_response }}</p>
+  </section>
+
+  <section class="panel p-4">
+    <h2 class="h5 fw-bold mb-3">Similar historical cases</h2>
+
+    {% if result.similar_tickets %}
+    <div class="table-responsive">
+      <table class="table align-middle">
+        <thead>
+          <tr>
+            <th>Source ID</th>
+            <th>Module</th>
+            <th>Similarity</th>
+          </tr>
+        </thead>
+        <tbody>
+          {% for item in result.similar_tickets %}
+          <tr>
+            <td>{{ item.ticket_id }}</td>
+            <td>{{ (item.module or "unknown")|replace('_',' ')|title }}</td>
+            <td>{{ (item.similarity * 100)|round(1) }}%</td>
+          </tr>
+          {% endfor %}
+        </tbody>
+      </table>
+    </div>
+    {% else %}
+    <p class="text-secondary mb-0">
+      No matching historical ticket found above the minimum threshold.
+    </p>
+    {% endif %}
+  </section>
+
+  <p class="text-secondary small mt-3">
+    Processing time: {{ result.processing_time_ms }} ms.
+    Verify the suggested response with an authorized support person before making changes.
+  </p>
+
+</main>
+</body>
+</html>

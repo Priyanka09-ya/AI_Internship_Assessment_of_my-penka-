@@ -1,0 +1,417 @@
+[
+  {
+    "ticket_id": "T-20001",
+    "predicted_module": "hr_payroll",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.32,
+    "suggested_response": "after asking, the employee's bank account changed after pay approval, so the file still held the old account. Payroll checks whether the file has already been sent before replacing anything. For an unsent file, rerun that employee and make the bank file again.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10021",
+        "similarity": 0.2141,
+        "module": "hr_payroll"
+      }
+    ],
+    "processing_time_ms": 18.04
+  },
+  {
+    "ticket_id": "T-20002",
+    "predicted_module": "inventory",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.42,
+    "suggested_response": "The spreadsheet treated serial numbers as numbers and dropped their starting zeroes. Stores uses the original list and makes the Serial column Text. Preview the full numbers before replacing the failed draft and importing once.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10038",
+        "similarity": 0.2808,
+        "module": "inventory"
+      }
+    ],
+    "processing_time_ms": 3.02
+  },
+  {
+    "ticket_id": "T-20003",
+    "predicted_module": "sales",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.24,
+    "suggested_response": "after asking, the count sheet listed cartons while the upload assumed individual pieces. Stores maps the Count unit column and previews the item's existing carton size. The stores supervisor checks the converted quantity before loading the draft.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10035",
+        "similarity": 0.1626,
+        "module": "sales"
+      }
+    ],
+    "processing_time_ms": 2.89
+  },
+  {
+    "ticket_id": "T-20004",
+    "predicted_module": "hr_payroll",
+    "is_clear": true,
+    "solvable_by_ai": false,
+    "requires_technical_team": true,
+    "requires_human_review": false,
+    "escalation_required": true,
+    "assigned_team": "Technical Support Team",
+    "status": "Escalation Required",
+    "confidence": 0.65,
+    "suggested_response": "This case requires technical investigation. Please send it to the technical support team with the error details and supporting evidence. Developer-only repair steps are withheld.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10053",
+        "similarity": 0.4315,
+        "module": "hr_payroll"
+      }
+    ],
+    "processing_time_ms": 3.64
+  },
+  {
+    "ticket_id": "T-20005",
+    "predicted_module": "procurement",
+    "is_clear": false,
+    "solvable_by_ai": false,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": true,
+    "assigned_team": "Human Support Team",
+    "status": "Escalation Required",
+    "confidence": 0.18,
+    "suggested_response": "Please share the exact error message/code, affected record or transaction ID, steps followed, and a screenshot or sample file.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10005",
+        "similarity": 0.123,
+        "module": "procurement"
+      }
+    ],
+    "processing_time_ms": 2.08
+  },
+  {
+    "ticket_id": "T-20006",
+    "predicted_module": "finance",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.44,
+    "suggested_response": "The bank search used value date while the statement used booking date. Finance changes Date basis to Booking date for the statement range. Refresh and compare totals before matching.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10030",
+        "similarity": 0.2917,
+        "module": "finance"
+      }
+    ],
+    "processing_time_ms": 2.05
+  },
+  {
+    "ticket_id": "T-20007",
+    "predicted_module": "finance",
+    "is_clear": true,
+    "solvable_by_ai": false,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": true,
+    "assigned_team": "Human Support Team",
+    "status": "Escalation Required",
+    "confidence": 0.0,
+    "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
+    "similar_tickets": [],
+    "processing_time_ms": 1.97
+  },
+  {
+    "ticket_id": "T-20008",
+    "predicted_module": "sales",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.29,
+    "suggested_response": "after asking, the missing items were recent support tickets hidden by a saved view's old dates. Support changes that user's Created date filter to the required rolling range. Refresh and compare with All Tickets before saving.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10059",
+        "similarity": 0.1909,
+        "module": "sales"
+      },
+      {
+        "ticket_id": "T-10019",
+        "similarity": 0.1897,
+        "module": "sales"
+      },
+      {
+        "ticket_id": "T-10042",
+        "similarity": 0.1299,
+        "module": "sales"
+      },
+      {
+        "ticket_id": "T-10051",
+        "similarity": 0.1259,
+        "module": "sales"
+      }
+    ],
+    "processing_time_ms": 2.38
+  },
+  {
+    "ticket_id": "T-20009",
+    "predicted_module": "procurement",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.6,
+    "suggested_response": "The buyer wanted to keep more goods than the order allowed. The buyer amends the order quantity with approval. Stores then records the accepted delivery once.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10009",
+        "similarity": 0.4019,
+        "module": "procurement"
+      }
+    ],
+    "processing_time_ms": 2.16
+  },
+  {
+    "ticket_id": "T-20010",
+    "predicted_module": "hr_payroll",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.2,
+    "suggested_response": "after asking, the missing page was the employee's payslip menu. Support adds approved employee payslip access to that login. The employee signs out and back in before checking again.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10010",
+        "similarity": 0.1332,
+        "module": "hr_payroll"
+      }
+    ],
+    "processing_time_ms": 1.57
+  },
+  {
+    "ticket_id": "T-20011",
+    "predicted_module": "finance",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.27,
+    "suggested_response": "The bank search used value date while the statement used booking date. Finance changes Date basis to Booking date for the statement range. Refresh and compare totals before matching.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10030",
+        "similarity": 0.1772,
+        "module": "finance"
+      }
+    ],
+    "processing_time_ms": 1.64
+  },
+  {
+    "ticket_id": "T-20012",
+    "predicted_module": "inventory",
+    "is_clear": true,
+    "solvable_by_ai": false,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": true,
+    "assigned_team": "Human Support Team",
+    "status": "Escalation Required",
+    "confidence": 0.0,
+    "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
+    "similar_tickets": [],
+    "processing_time_ms": 1.65
+  },
+  {
+    "ticket_id": "T-20013",
+    "predicted_module": "sales",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.9,
+    "suggested_response": "The customer's print language overrode the user's screen language. Sales admin corrects Document language on that customer's record. Reprint a sample without cancelling the bill.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10042",
+        "similarity": 0.5983,
+        "module": "sales"
+      },
+      {
+        "ticket_id": "T-10007",
+        "similarity": 0.1297,
+        "module": "sales"
+      }
+    ],
+    "processing_time_ms": 1.6
+  },
+  {
+    "ticket_id": "T-20014",
+    "predicted_module": "hr_payroll",
+    "is_clear": true,
+    "solvable_by_ai": false,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": true,
+    "assigned_team": "Human Support Team",
+    "status": "Escalation Required",
+    "confidence": 0.0,
+    "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
+    "similar_tickets": [],
+    "processing_time_ms": 1.64
+  },
+  {
+    "ticket_id": "T-20015",
+    "predicted_module": "hr_payroll",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.39,
+    "suggested_response": "after asking, the employee's bank account changed after pay approval, so the file still held the old account. Payroll checks whether the file has already been sent before replacing anything. For an unsent file, rerun that employee and make the bank file again.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10021",
+        "similarity": 0.2571,
+        "module": "hr_payroll"
+      },
+      {
+        "ticket_id": "T-10050",
+        "similarity": 0.1686,
+        "module": "hr_payroll"
+      }
+    ],
+    "processing_time_ms": 1.5
+  },
+  {
+    "ticket_id": "T-20016",
+    "predicted_module": "other",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.36,
+    "suggested_response": "after asking, the request was for payroll training for new staff. Support sent it to the account manager to arrange a session. No pay records were changed.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10025",
+        "similarity": 0.243,
+        "module": "other"
+      }
+    ],
+    "processing_time_ms": 1.52
+  },
+  {
+    "ticket_id": "T-20017",
+    "predicted_module": "sales",
+    "is_clear": true,
+    "solvable_by_ai": false,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": true,
+    "assigned_team": "Human Support Team",
+    "status": "Escalation Required",
+    "confidence": 0.0,
+    "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
+    "similar_tickets": [],
+    "processing_time_ms": 3.19
+  },
+  {
+    "ticket_id": "T-20018",
+    "predicted_module": "finance",
+    "is_clear": true,
+    "solvable_by_ai": false,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": true,
+    "assigned_team": "Human Support Team",
+    "status": "Escalation Required",
+    "confidence": 0.0,
+    "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
+    "similar_tickets": [],
+    "processing_time_ms": 1.69
+  },
+  {
+    "ticket_id": "T-20019",
+    "predicted_module": "inventory",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.29,
+    "suggested_response": "The cancelled order still held the stock aside. Support confirms the cancellation and releases its reservation in Inventory > Reservations. Check the free quantity before trying the delivery once.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10006",
+        "similarity": 0.1907,
+        "module": "inventory"
+      }
+    ],
+    "processing_time_ms": 1.54
+  },
+  {
+    "ticket_id": "T-20020",
+    "predicted_module": "hr_payroll",
+    "is_clear": true,
+    "solvable_by_ai": true,
+    "requires_technical_team": false,
+    "requires_human_review": false,
+    "escalation_required": false,
+    "assigned_team": "AI Support Assistant",
+    "status": "Resolved by AI",
+    "confidence": 0.3,
+    "suggested_response": "after asking, approved leave was missing from an attendance draft made earlier. HR uses Refresh approved leave on the unapproved monthly draft. Review the dated entries before approving it for payroll.",
+    "similar_tickets": [
+      {
+        "ticket_id": "T-10050",
+        "similarity": 0.2014,
+        "module": "hr_payroll"
+      }
+    ],
+    "processing_time_ms": 1.45
+  }
+]
