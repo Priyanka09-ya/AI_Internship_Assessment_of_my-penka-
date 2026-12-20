@@ -18,7 +18,7 @@
         "module": "hr_payroll"
       }
     ],
-    "processing_time_ms": 155.8
+    "processing_time_ms": 108.35
   },
   {
     "ticket_id": "T-20002",
@@ -39,7 +39,7 @@
         "module": "inventory"
       }
     ],
-    "processing_time_ms": 1.89
+    "processing_time_ms": 2.38
   },
   {
     "ticket_id": "T-20003",
@@ -60,7 +60,7 @@
         "module": "sales"
       }
     ],
-    "processing_time_ms": 1.7
+    "processing_time_ms": 2.07
   },
   {
     "ticket_id": "T-20004",
@@ -81,7 +81,7 @@
         "module": "hr_payroll"
       }
     ],
-    "processing_time_ms": 1.72
+    "processing_time_ms": 2.08
   },
   {
     "ticket_id": "T-20005",
@@ -102,7 +102,7 @@
         "module": "procurement"
       }
     ],
-    "processing_time_ms": 1.71
+    "processing_time_ms": 1.43
   },
   {
     "ticket_id": "T-20006",
@@ -123,7 +123,7 @@
         "module": "finance"
       }
     ],
-    "processing_time_ms": 1.72
+    "processing_time_ms": 1.41
   },
   {
     "ticket_id": "T-20007",
@@ -138,7 +138,7 @@
     "confidence": 0.0,
     "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
     "similar_tickets": [],
-    "processing_time_ms": 2.77
+    "processing_time_ms": 1.37
   },
   {
     "ticket_id": "T-20008",
@@ -174,7 +174,7 @@
         "module": "sales"
       }
     ],
-    "processing_time_ms": 2.45
+    "processing_time_ms": 1.38
   },
   {
     "ticket_id": "T-20009",
@@ -195,7 +195,7 @@
         "module": "procurement"
       }
     ],
-    "processing_time_ms": 1.72
+    "processing_time_ms": 1.38
   },
   {
     "ticket_id": "T-20010",
@@ -216,7 +216,7 @@
         "module": "hr_payroll"
       }
     ],
-    "processing_time_ms": 1.68
+    "processing_time_ms": 1.32
   },
   {
     "ticket_id": "T-20011",
@@ -237,7 +237,7 @@
         "module": "finance"
       }
     ],
-    "processing_time_ms": 1.81
+    "processing_time_ms": 3.61
   },
   {
     "ticket_id": "T-20012",
@@ -252,7 +252,7 @@
     "confidence": 0.0,
     "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
     "similar_tickets": [],
-    "processing_time_ms": 1.76
+    "processing_time_ms": 3.5
   },
   {
     "ticket_id": "T-20013",
@@ -278,7 +278,7 @@
         "module": "sales"
       }
     ],
-    "processing_time_ms": 1.72
+    "processing_time_ms": 1.58
   },
   {
     "ticket_id": "T-20014",
@@ -293,7 +293,7 @@
     "confidence": 0.0,
     "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
     "similar_tickets": [],
-    "processing_time_ms": 1.71
+    "processing_time_ms": 1.5
   },
   {
     "ticket_id": "T-20015",
@@ -319,7 +319,7 @@
         "module": "hr_payroll"
       }
     ],
-    "processing_time_ms": 2.89
+    "processing_time_ms": 1.47
   },
   {
     "ticket_id": "T-20016",
@@ -340,7 +340,7 @@
         "module": "other"
       }
     ],
-    "processing_time_ms": 3.51
+    "processing_time_ms": 1.4
   },
   {
     "ticket_id": "T-20017",
@@ -355,7 +355,7 @@
     "confidence": 0.0,
     "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
     "similar_tickets": [],
-    "processing_time_ms": 3.56
+    "processing_time_ms": 1.37
   },
   {
     "ticket_id": "T-20018",
@@ -370,7 +370,7 @@
     "confidence": 0.0,
     "suggested_response": "No sufficiently similar documented case was found. This ticket requires human support investigation. Please collect the relevant record reference, date, filters and supporting evidence. Do not change posted data based on a guess.",
     "similar_tickets": [],
-    "processing_time_ms": 1.91
+    "processing_time_ms": 1.41
   },
   {
     "ticket_id": "T-20019",
@@ -391,7 +391,7 @@
         "module": "inventory"
       }
     ],
-    "processing_time_ms": 1.79
+    "processing_time_ms": 1.48
   },
   {
     "ticket_id": "T-20020",
@@ -412,6 +412,6 @@
         "module": "hr_payroll"
       }
     ],
-    "processing_time_ms": 1.67
+    "processing_time_ms": 1.34
   }
 ]
