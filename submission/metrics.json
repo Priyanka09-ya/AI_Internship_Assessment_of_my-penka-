@@ -1,3 +1,4 @@
+
 {
   "schema_version": "1.0",
   "candidate_name": "AI Support Ticket Assistant",
@@ -7,9 +8,7 @@
     "solvability_accuracy": 0.65,
     "clarity_f1": 0.5671,
     "technical_routing_f1": 0.6571,
-    "module_macro_f1": 0.8679,
     "citation_hit_rate": 0.3,
-    "avg_cost_usd_per_ticket": 0.0,
-    "avg_processing_time_ms": 2.95
+    "avg_cost_usd_per_ticket": 0.0
   }
 }
